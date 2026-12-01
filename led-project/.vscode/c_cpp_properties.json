@@ -17,9 +17,7 @@
                 "/home/codespace/.platformio/packages/framework-arduino-avr/libraries/SPI/src",
                 "/home/codespace/.platformio/packages/framework-arduino-avr/libraries/SoftwareSerial/src",
                 "/home/codespace/.platformio/packages/framework-arduino-avr/libraries/Wire/src",
-                "/home/codespace/.platformio/packages/toolchain-atmelavr/lib/gcc/avr/7.3.0/include-fixed",
-                "/home/codespace/.platformio/packages/toolchain-atmelavr/lib/gcc/avr/7.3.0/include",
-                "/home/codespace/.platformio/packages/toolchain-atmelavr/avr/include"
+                ""
             ],
             "browse": {
                 "limitSymbolsToIncludedHeaders": true,
@@ -33,9 +31,7 @@
                     "/home/codespace/.platformio/packages/framework-arduino-avr/libraries/SPI/src",
                     "/home/codespace/.platformio/packages/framework-arduino-avr/libraries/SoftwareSerial/src",
                     "/home/codespace/.platformio/packages/framework-arduino-avr/libraries/Wire/src",
-                    "/home/codespace/.platformio/packages/toolchain-atmelavr/lib/gcc/avr/7.3.0/include-fixed",
-                    "/home/codespace/.platformio/packages/toolchain-atmelavr/lib/gcc/avr/7.3.0/include",
-                    "/home/codespace/.platformio/packages/toolchain-atmelavr/avr/include"
+                    ""
                 ]
             },
             "defines": [
